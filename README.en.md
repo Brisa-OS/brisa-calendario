@@ -2,11 +2,17 @@
 
 # Brisa Calendário
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Screenshot on the tablet"></p>
+
 Calendar with offline Brazilian holidays and appointments.
 
 Part of **[Brisa OS](https://github.com/Brisa-OS/brisa-os)**, a lightweight, touch-first Linux system for the Ainol
 Novo 7 tablet (Allwinner A13). Development happens in `brisa-os`; this repository is a copy synced on every
 release, for those who want to study or reuse just this program. The interface is in Brazilian Portuguese and English.
+
+## How to use
+
+Move between months with **‹ ›** and **Today**; tap a day and **+ New event**. National holidays come marked, and the Clock reminds you 10 minutes before
 
 ## Hardware
 

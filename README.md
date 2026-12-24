@@ -2,11 +2,17 @@
 
 # Brisa Calendário
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Captura de tela no tablet"></p>
+
 Calendário com feriados nacionais (offline) e compromissos.
 
 Faz parte do **[Brisa OS](https://github.com/Brisa-OS/brisa-os)**, sistema Linux leve e feito para toque para o
 tablet Ainol Novo 7 (Allwinner A13). O desenvolvimento acontece no `brisa-os`; este repositório é uma cópia
 sincronizada a cada publicação, para quem quer estudar ou reaproveitar só este programa.
+
+## Como usar
+
+Navegue pelos meses com **‹ ›** e **Hoje**; toque num dia e em **+ Novo compromisso**. Feriados nacionais já vêm marcados, e o Relógio avisa 10 minutos antes
 
 ## Hardware
 
